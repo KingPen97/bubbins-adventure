@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyStats" format=3 uid="uid://l5cruddpmjk6"]
+
+[ext_resource type="Script" uid="uid://dlkiqfl53dpui" path="res://enemy_stats.gd" id="1_81k6p"]
+[ext_resource type="SpriteFrames" uid="uid://b0yepdymme1k7" path="res://TRUMP_FRAMES.tres" id="2_7uwmp"]
+
+[resource]
+script = ExtResource("1_81k6p")
+enemy_name = "TRUMP"
+sprite_frames = ExtResource("2_7uwmp")
+metadata/_custom_type_script = "uid://dlkiqfl53dpui"
